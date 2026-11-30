@@ -1,0 +1,14 @@
+monai==1.4.0
+fastapi==0.115.12
+uvicorn==0.34.2
+scikit-learn==1.6.1
+nibabel==5.3.2
+SimpleITK==2.5.0
+dipy==1.11.0
+nilearn==0.11.1
+matplotlib==3.10.3
+optuna==4.3.0
+einops==0.8.1
+pytorch-lightning==2.5.1.post0
+timm==0.9.2
+python-multipart==0.0.20

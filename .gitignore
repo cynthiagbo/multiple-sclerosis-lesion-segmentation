@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Medical images and datasets
+imagenes/
+preprocesado/
+segmentaciones/
+
+# Credentials
+.env
+.env.*
+
+# Temporary files
+*.log
+
+enlace.txt
